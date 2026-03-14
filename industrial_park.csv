@@ -1,0 +1,25 @@
+Hour,Temperature,WindSpeed,Radiation,HistoricalDemand,AreaName
+0,25.0,8.0,0,3000,Industrial Park
+1,24.5,8.2,0,2900,Industrial Park
+2,24.0,8.1,0,2850,Industrial Park
+3,23.5,8.0,0,2800,Industrial Park
+4,23.0,7.8,0,2800,Industrial Park
+5,22.8,7.5,10,2900,Industrial Park
+6,24.0,8.0,180,3500,Industrial Park
+7,26.5,8.5,450,4200,Industrial Park
+8,29.0,9.0,700,4800,Industrial Park
+9,31.5,9.5,880,5200,Industrial Park
+10,34.0,10.0,980,5500,Industrial Park
+11,36.0,10.5,1050,5600,Industrial Park
+12,37.5,10.8,1100,5700,Industrial Park
+13,38.0,11.0,1120,5650,Industrial Park
+14,37.0,10.9,1080,5500,Industrial Park
+15,35.5,10.5,950,5200,Industrial Park
+16,33.5,10.0,750,5000,Industrial Park
+17,31.5,9.5,500,4800,Industrial Park
+18,29.0,9.0,200,4700,Industrial Park
+19,27.0,8.5,50,4600,Industrial Park
+20,26.0,8.2,0,4500,Industrial Park
+21,25.5,8.0,0,4200,Industrial Park
+22,25.0,7.8,0,3800,Industrial Park
+23,24.8,7.5,0,3400,Industrial Park

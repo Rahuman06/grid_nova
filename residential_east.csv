@@ -1,0 +1,25 @@
+Hour,Temperature,WindSpeed,Radiation,HistoricalDemand,AreaName
+0,18.0,2.0,0,250,Residential East
+1,17.5,2.2,0,220,Residential East
+2,17.0,2.1,0,200,Residential East
+3,16.5,2.0,0,190,Residential East
+4,16.0,1.8,0,230,Residential East
+5,16.2,1.5,15,450,Residential East
+6,18.0,2.0,250,850,Residential East
+7,21.5,2.5,550,950,Residential East
+8,24.0,3.0,780,700,Residential East
+9,26.5,3.5,920,550,Residential East
+10,29.0,4.0,1020,480,Residential East
+11,31.0,4.5,1100,450,Residential East
+12,32.5,4.8,1150,440,Residential East
+13,33.0,5.0,1120,430,Residential East
+14,32.0,4.9,1050,450,Residential East
+15,30.5,4.5,880,480,Residential East
+16,28.5,4.0,650,550,Residential East
+17,26.5,3.5,380,850,Residential East
+18,24.0,3.0,120,1150,Residential East
+19,22.0,2.5,20,1300,Residential East
+20,21.0,2.2,0,1100,Residential East
+21,20.5,2.0,0,850,Residential East
+22,20.0,1.8,0,550,Residential East
+23,19.8,1.5,0,350,Residential East

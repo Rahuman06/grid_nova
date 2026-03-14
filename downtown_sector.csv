@@ -1,0 +1,25 @@
+Hour,Temperature,WindSpeed,Radiation,HistoricalDemand,AreaName
+0,22.0,3.0,0,600,Downtown Sector
+1,21.5,3.2,0,550,Downtown Sector
+2,21.0,3.1,0,500,Downtown Sector
+3,20.5,3.0,0,480,Downtown Sector
+4,20.0,2.8,0,470,Downtown Sector
+5,19.8,2.5,5,520,Downtown Sector
+6,21.0,3.0,120,700,Downtown Sector
+7,23.5,3.5,350,900,Downtown Sector
+8,26.0,4.0,550,1100,Downtown Sector
+9,28.5,4.5,720,1300,Downtown Sector
+10,31.0,5.0,850,1450,Downtown Sector
+11,33.0,5.5,920,1550,Downtown Sector
+12,34.5,5.8,980,1600,Downtown Sector
+13,35.0,6.0,990,1580,Downtown Sector
+14,34.0,5.9,940,1500,Downtown Sector
+15,32.5,5.5,820,1400,Downtown Sector
+16,30.5,5.0,620,1350,Downtown Sector
+17,28.5,4.5,400,1400,Downtown Sector
+18,26.0,4.0,150,1500,Downtown Sector
+19,24.0,3.5,30,1650,Downtown Sector
+20,23.0,3.2,0,1700,Downtown Sector
+21,22.5,3.0,0,1500,Downtown Sector
+22,22.0,2.8,0,1200,Downtown Sector
+23,21.8,2.5,0,900,Downtown Sector
